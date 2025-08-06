@@ -1,0 +1,1758 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="PictureBox1.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="PictureBox1.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="PictureBox1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1029, -2</value>
+  </data>
+  <data name="PictureBox1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>322, 47</value>
+  </data>
+  <data name="PictureBox1.SizeMode" type="System.Windows.Forms.PictureBoxSizeMode, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="PictureBox1.TabIndex" type="System.Int32, mscorlib">
+    <value>70</value>
+  </data>
+  <data name="&gt;&gt;PictureBox1.Name" xml:space="preserve">
+    <value>PictureBox1</value>
+  </data>
+  <data name="&gt;&gt;PictureBox1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;PictureBox1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;PictureBox1.ZOrder" xml:space="preserve">
+    <value>39</value>
+  </data>
+  <data name="Label1.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Arial, 20pt, style=Bold, Italic, Underline</value>
+  </data>
+  <data name="Label1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>472, 5</value>
+  </data>
+  <data name="Label1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>420, 72</value>
+  </data>
+  <data name="Label1.TabIndex" type="System.Int32, mscorlib">
+    <value>71</value>
+  </data>
+  <data name="Label1.Text" xml:space="preserve">
+    <value>WATER TANK SYSTEM
+
+</value>
+  </data>
+  <data name="&gt;&gt;Label1.Name" xml:space="preserve">
+    <value>Label1</value>
+  </data>
+  <data name="&gt;&gt;Label1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Label1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Label1.ZOrder" xml:space="preserve">
+    <value>38</value>
+  </data>
+  <metadata name="OpcDaCom1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <data name="WaterPump1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>On</value>
+  </data>
+  <data name="WaterPump1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>217, 594</value>
+  </data>
+  <data name="WaterPump1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>320, 152</value>
+  </data>
+  <data name="WaterPump1.TabIndex" type="System.Int32, mscorlib">
+    <value>72</value>
+  </data>
+  <data name="&gt;&gt;WaterPump1.Name" xml:space="preserve">
+    <value>WaterPump1</value>
+  </data>
+  <data name="&gt;&gt;WaterPump1.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.WaterPump, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;WaterPump1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;WaterPump1.ZOrder" xml:space="preserve">
+    <value>40</value>
+  </data>
+  <metadata name="OpcDaCom1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="&gt;&gt;OpcDaCom1.Name" xml:space="preserve">
+    <value>OpcDaCom1</value>
+  </data>
+  <data name="&gt;&gt;OpcDaCom1.Type" xml:space="preserve">
+    <value>AdvancedHMIDrivers.OpcDaCom, AdvancedHMIDrivers, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;SoundPlayer1.Name" xml:space="preserve">
+    <value>SoundPlayer1</value>
+  </data>
+  <data name="&gt;&gt;SoundPlayer1.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.SoundPlayer, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>WATER_TANK</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="PilotLight1.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Arial, 10pt</value>
+  </data>
+  <data name="PilotLight1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>On</value>
+  </data>
+  <data name="PilotLight1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 600</value>
+  </data>
+  <data name="PilotLight1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 146</value>
+  </data>
+  <data name="PilotLight1.TabIndex" type="System.Int32, mscorlib">
+    <value>73</value>
+  </data>
+  <data name="PilotLight1.Text" xml:space="preserve">
+    <value>LOW-LOW LEVEL</value>
+  </data>
+  <data name="&gt;&gt;PilotLight1.Name" xml:space="preserve">
+    <value>PilotLight1</value>
+  </data>
+  <data name="&gt;&gt;PilotLight1.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.PilotLight, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;PilotLight1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;PilotLight1.ZOrder" xml:space="preserve">
+    <value>37</value>
+  </data>
+  <data name="PilotLight2.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Arial, 10pt</value>
+  </data>
+  <data name="PilotLight2.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>On</value>
+  </data>
+  <data name="PilotLight2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 437</value>
+  </data>
+  <data name="PilotLight2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 146</value>
+  </data>
+  <data name="PilotLight2.TabIndex" type="System.Int32, mscorlib">
+    <value>74</value>
+  </data>
+  <data name="PilotLight2.Text" xml:space="preserve">
+    <value>LOW LEVEL </value>
+  </data>
+  <data name="&gt;&gt;PilotLight2.Name" xml:space="preserve">
+    <value>PilotLight2</value>
+  </data>
+  <data name="&gt;&gt;PilotLight2.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.PilotLight, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;PilotLight2.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;PilotLight2.ZOrder" xml:space="preserve">
+    <value>36</value>
+  </data>
+  <data name="PilotLight3.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Arial, 10pt</value>
+  </data>
+  <data name="PilotLight3.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>On</value>
+  </data>
+  <data name="PilotLight3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 279</value>
+  </data>
+  <data name="PilotLight3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>99, 145</value>
+  </data>
+  <data name="PilotLight3.TabIndex" type="System.Int32, mscorlib">
+    <value>75</value>
+  </data>
+  <data name="PilotLight3.Text" xml:space="preserve">
+    <value>HIGH LEVEL</value>
+  </data>
+  <data name="&gt;&gt;PilotLight3.Name" xml:space="preserve">
+    <value>PilotLight3</value>
+  </data>
+  <data name="&gt;&gt;PilotLight3.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.PilotLight, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;PilotLight3.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;PilotLight3.ZOrder" xml:space="preserve">
+    <value>35</value>
+  </data>
+  <data name="PilotLight4.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Arial, 10pt</value>
+  </data>
+  <data name="PilotLight4.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>On</value>
+  </data>
+  <data name="PilotLight4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 114</value>
+  </data>
+  <data name="PilotLight4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>102, 149</value>
+  </data>
+  <data name="PilotLight4.TabIndex" type="System.Int32, mscorlib">
+    <value>76</value>
+  </data>
+  <data name="PilotLight4.Text" xml:space="preserve">
+    <value>HIGH-HIGH LEVEL</value>
+  </data>
+  <data name="&gt;&gt;PilotLight4.Name" xml:space="preserve">
+    <value>PilotLight4</value>
+  </data>
+  <data name="&gt;&gt;PilotLight4.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.PilotLight, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;PilotLight4.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;PilotLight4.ZOrder" xml:space="preserve">
+    <value>34</value>
+  </data>
+  <data name="Tank1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>987, 83</value>
+  </data>
+  <data name="Tank1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>215, 188</value>
+  </data>
+  <data name="Tank1.TabIndex" type="System.Int32, mscorlib">
+    <value>77</value>
+  </data>
+  <data name="Tank1.Text" xml:space="preserve">
+    <value>Tank1</value>
+  </data>
+  <data name="&gt;&gt;Tank1.Name" xml:space="preserve">
+    <value>Tank1</value>
+  </data>
+  <data name="&gt;&gt;Tank1.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.Tank, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;Tank1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Tank1.ZOrder" xml:space="preserve">
+    <value>33</value>
+  </data>
+  <data name="Pipe1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>On</value>
+  </data>
+  <data name="Pipe1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1227, 437</value>
+  </data>
+  <data name="Pipe1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>96, 103</value>
+  </data>
+  <data name="Pipe1.TabIndex" type="System.Int32, mscorlib">
+    <value>78</value>
+  </data>
+  <data name="&gt;&gt;Pipe1.Name" xml:space="preserve">
+    <value>Pipe1</value>
+  </data>
+  <data name="&gt;&gt;Pipe1.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.Pipe, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;Pipe1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Pipe1.ZOrder" xml:space="preserve">
+    <value>32</value>
+  </data>
+  <data name="BarMeter1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>801, 80</value>
+  </data>
+  <assembly alias="MfgControl.AdvancedHMI.Drivers" name="MfgControl.AdvancedHMI.Drivers, Version=3.99.19.2, Culture=neutral, PublicKeyToken=null" />
+  <data name="BarMeter1.PLCAddressValue" type="MfgControl.AdvancedHMI.Drivers.PLCAddressItem, MfgControl.AdvancedHMI.Drivers">
+    <value>N7:0</value>
+  </data>
+  <data name="BarMeter1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>178, 138</value>
+  </data>
+  <data name="BarMeter1.TabIndex" type="System.Int32, mscorlib">
+    <value>80</value>
+  </data>
+  <data name="BarMeter1.Text" xml:space="preserve">
+    <value>BarMeter1</value>
+  </data>
+  <data name="&gt;&gt;BarMeter1.Name" xml:space="preserve">
+    <value>BarMeter1</value>
+  </data>
+  <data name="&gt;&gt;BarMeter1.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BarMeter, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BarMeter1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BarMeter1.ZOrder" xml:space="preserve">
+    <value>31</value>
+  </data>
+  <data name="Pipe3.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>On</value>
+  </data>
+  <data name="Pipe3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>577, 453</value>
+  </data>
+  <data name="Pipe3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>452, 36</value>
+  </data>
+  <data name="Pipe3.TabIndex" type="System.Int32, mscorlib">
+    <value>81</value>
+  </data>
+  <data name="&gt;&gt;Pipe3.Name" xml:space="preserve">
+    <value>Pipe3</value>
+  </data>
+  <data name="&gt;&gt;Pipe3.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.Pipe, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;Pipe3.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Pipe3.ZOrder" xml:space="preserve">
+    <value>30</value>
+  </data>
+  <data name="Pipe4.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>On</value>
+  </data>
+  <data name="Pipe4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1029, 405</value>
+  </data>
+  <data name="Pipe4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>112, 96</value>
+  </data>
+  <data name="Pipe4.TabIndex" type="System.Int32, mscorlib">
+    <value>82</value>
+  </data>
+  <data name="&gt;&gt;Pipe4.Name" xml:space="preserve">
+    <value>Pipe4</value>
+  </data>
+  <data name="&gt;&gt;Pipe4.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.Pipe, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;Pipe4.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Pipe4.ZOrder" xml:space="preserve">
+    <value>29</value>
+  </data>
+  <data name="Pipe2.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>On</value>
+  </data>
+  <data name="Pipe2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1066, 269</value>
+  </data>
+  <data name="Pipe2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>36, 138</value>
+  </data>
+  <data name="Pipe2.TabIndex" type="System.Int32, mscorlib">
+    <value>83</value>
+  </data>
+  <data name="&gt;&gt;Pipe2.Name" xml:space="preserve">
+    <value>Pipe2</value>
+  </data>
+  <data name="&gt;&gt;Pipe2.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.Pipe, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;Pipe2.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Pipe2.ZOrder" xml:space="preserve">
+    <value>28</value>
+  </data>
+  <data name="Pipe5.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>On</value>
+  </data>
+  <data name="Pipe5.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1140, 450</value>
+  </data>
+  <data name="Pipe5.Size" type="System.Drawing.Size, System.Drawing">
+    <value>87, 36</value>
+  </data>
+  <data name="Pipe5.TabIndex" type="System.Int32, mscorlib">
+    <value>84</value>
+  </data>
+  <data name="&gt;&gt;Pipe5.Name" xml:space="preserve">
+    <value>Pipe5</value>
+  </data>
+  <data name="&gt;&gt;Pipe5.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.Pipe, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;Pipe5.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Pipe5.ZOrder" xml:space="preserve">
+    <value>27</value>
+  </data>
+  <data name="BasicLabel1.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="BasicLabel1.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Arial, 15pt, style=Bold</value>
+  </data>
+  <data name="BasicLabel1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1171, 583</value>
+  </data>
+  <data name="BasicLabel1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>248, 30</value>
+  </data>
+  <data name="BasicLabel1.TabIndex" type="System.Int32, mscorlib">
+    <value>85</value>
+  </data>
+  <data name="BasicLabel1.Text" xml:space="preserve">
+    <value>DISCHARGE VALVE</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel1.Name" xml:space="preserve">
+    <value>BasicLabel1</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel1.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel1.ZOrder" xml:space="preserve">
+    <value>26</value>
+  </data>
+  <data name="BasicLabel2.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="BasicLabel2.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Arial, 15pt, style=Bold</value>
+  </data>
+  <data name="BasicLabel2.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="BasicLabel2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>291, 762</value>
+  </data>
+  <data name="BasicLabel2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 30</value>
+  </data>
+  <data name="BasicLabel2.TabIndex" type="System.Int32, mscorlib">
+    <value>86</value>
+  </data>
+  <data name="BasicLabel2.Text" xml:space="preserve">
+    <value>WATER PUMP</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel2.Name" xml:space="preserve">
+    <value>BasicLabel2</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel2.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel2.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel2.ZOrder" xml:space="preserve">
+    <value>25</value>
+  </data>
+  <data name="BasicLabel3.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="BasicLabel3.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Arial, 15pt, style=Bold</value>
+  </data>
+  <data name="BasicLabel3.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="BasicLabel3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1014, 173</value>
+  </data>
+  <data name="BasicLabel3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>79, 30</value>
+  </data>
+  <data name="BasicLabel3.TabIndex" type="System.Int32, mscorlib">
+    <value>87</value>
+  </data>
+  <data name="BasicLabel3.Text" xml:space="preserve">
+    <value>TANK</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel3.Name" xml:space="preserve">
+    <value>BasicLabel3</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel3.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel3.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel3.ZOrder" xml:space="preserve">
+    <value>24</value>
+  </data>
+  <data name="BasicLabel7.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="BasicLabel7.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Arial, 12pt</value>
+  </data>
+  <data name="BasicLabel7.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="BasicLabel7.Location" type="System.Drawing.Point, System.Drawing">
+    <value>686, 187</value>
+  </data>
+  <data name="BasicLabel7.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 23</value>
+  </data>
+  <data name="BasicLabel7.TabIndex" type="System.Int32, mscorlib">
+    <value>91</value>
+  </data>
+  <data name="BasicLabel7.Text" xml:space="preserve">
+    <value>LOW-LOW</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel7.Name" xml:space="preserve">
+    <value>BasicLabel7</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel7.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel7.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel7.ZOrder" xml:space="preserve">
+    <value>23</value>
+  </data>
+  <data name="BasicLabel4.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="BasicLabel4.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Arial, 12pt</value>
+  </data>
+  <data name="BasicLabel4.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="BasicLabel4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>708, 125</value>
+  </data>
+  <data name="BasicLabel4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>58, 23</value>
+  </data>
+  <data name="BasicLabel4.TabIndex" type="System.Int32, mscorlib">
+    <value>92</value>
+  </data>
+  <data name="BasicLabel4.Text" xml:space="preserve">
+    <value>HIGH</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel4.Name" xml:space="preserve">
+    <value>BasicLabel4</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel4.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel4.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel4.ZOrder" xml:space="preserve">
+    <value>22</value>
+  </data>
+  <data name="BasicLabel5.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="BasicLabel5.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Arial, 12pt</value>
+  </data>
+  <data name="BasicLabel5.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="BasicLabel5.Location" type="System.Drawing.Point, System.Drawing">
+    <value>686, 92</value>
+  </data>
+  <data name="BasicLabel5.Size" type="System.Drawing.Size, System.Drawing">
+    <value>113, 23</value>
+  </data>
+  <data name="BasicLabel5.TabIndex" type="System.Int32, mscorlib">
+    <value>93</value>
+  </data>
+  <data name="BasicLabel5.Text" xml:space="preserve">
+    <value>HIGH-HIGH</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel5.Name" xml:space="preserve">
+    <value>BasicLabel5</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel5.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel5.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel5.ZOrder" xml:space="preserve">
+    <value>21</value>
+  </data>
+  <data name="BasicLabel6.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="BasicLabel6.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Arial, 12pt</value>
+  </data>
+  <data name="BasicLabel6.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="BasicLabel6.Location" type="System.Drawing.Point, System.Drawing">
+    <value>711, 157</value>
+  </data>
+  <data name="BasicLabel6.Size" type="System.Drawing.Size, System.Drawing">
+    <value>56, 23</value>
+  </data>
+  <data name="BasicLabel6.TabIndex" type="System.Int32, mscorlib">
+    <value>94</value>
+  </data>
+  <data name="BasicLabel6.Text" xml:space="preserve">
+    <value>LOW</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel6.Name" xml:space="preserve">
+    <value>BasicLabel6</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel6.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel6.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel6.ZOrder" xml:space="preserve">
+    <value>20</value>
+  </data>
+  <data name="BasicIndicator1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>On</value>
+  </data>
+  <data name="BasicIndicator1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1253, 72</value>
+  </data>
+  <data name="BasicIndicator1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>69, 64</value>
+  </data>
+  <data name="BasicIndicator1.TabIndex" type="System.Int32, mscorlib">
+    <value>95</value>
+  </data>
+  <data name="&gt;&gt;BasicIndicator1.Name" xml:space="preserve">
+    <value>BasicIndicator1</value>
+  </data>
+  <data name="&gt;&gt;BasicIndicator1.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicIndicator, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicIndicator1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicIndicator1.ZOrder" xml:space="preserve">
+    <value>19</value>
+  </data>
+  <data name="BasicIndicator2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1253, 176</value>
+  </data>
+  <data name="BasicIndicator2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>69, 64</value>
+  </data>
+  <data name="BasicIndicator2.TabIndex" type="System.Int32, mscorlib">
+    <value>96</value>
+  </data>
+  <data name="&gt;&gt;BasicIndicator2.Name" xml:space="preserve">
+    <value>BasicIndicator2</value>
+  </data>
+  <data name="&gt;&gt;BasicIndicator2.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicIndicator, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicIndicator2.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicIndicator2.ZOrder" xml:space="preserve">
+    <value>18</value>
+  </data>
+  <data name="BasicIndicator3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1253, 289</value>
+  </data>
+  <data name="BasicIndicator3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>69, 64</value>
+  </data>
+  <data name="BasicIndicator3.TabIndex" type="System.Int32, mscorlib">
+    <value>97</value>
+  </data>
+  <data name="&gt;&gt;BasicIndicator3.Name" xml:space="preserve">
+    <value>BasicIndicator3</value>
+  </data>
+  <data name="&gt;&gt;BasicIndicator3.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicIndicator, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicIndicator3.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicIndicator3.ZOrder" xml:space="preserve">
+    <value>17</value>
+  </data>
+  <data name="BasicLabel8.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="BasicLabel8.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Arial, 12pt</value>
+  </data>
+  <data name="BasicLabel8.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="BasicLabel8.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1230, 246</value>
+  </data>
+  <data name="BasicLabel8.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 23</value>
+  </data>
+  <data name="BasicLabel8.TabIndex" type="System.Int32, mscorlib">
+    <value>98</value>
+  </data>
+  <data name="BasicLabel8.Text" xml:space="preserve">
+    <value>LOW-LOW</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel8.Name" xml:space="preserve">
+    <value>BasicLabel8</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel8.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel8.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel8.ZOrder" xml:space="preserve">
+    <value>16</value>
+  </data>
+  <data name="BasicLabel9.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="BasicLabel9.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Arial, 12pt</value>
+  </data>
+  <data name="BasicLabel9.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="BasicLabel9.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1230, 139</value>
+  </data>
+  <data name="BasicLabel9.Size" type="System.Drawing.Size, System.Drawing">
+    <value>113, 23</value>
+  </data>
+  <data name="BasicLabel9.TabIndex" type="System.Int32, mscorlib">
+    <value>99</value>
+  </data>
+  <data name="BasicLabel9.Text" xml:space="preserve">
+    <value>HIGH-HIGH</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel9.Name" xml:space="preserve">
+    <value>BasicLabel9</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel9.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel9.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel9.ZOrder" xml:space="preserve">
+    <value>15</value>
+  </data>
+  <data name="BasicLabel10.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="BasicLabel10.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Arial, 12pt</value>
+  </data>
+  <data name="BasicLabel10.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="BasicLabel10.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1241, 366</value>
+  </data>
+  <data name="BasicLabel10.Size" type="System.Drawing.Size, System.Drawing">
+    <value>98, 23</value>
+  </data>
+  <data name="BasicLabel10.TabIndex" type="System.Int32, mscorlib">
+    <value>100</value>
+  </data>
+  <data name="BasicLabel10.Text" xml:space="preserve">
+    <value>RUNNING</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel10.Name" xml:space="preserve">
+    <value>BasicLabel10</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel10.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel10.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel10.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="BasicLabel11.Location" type="System.Drawing.Point, System.Drawing">
+    <value>577, 452</value>
+  </data>
+  <data name="BasicLabel11.Size" type="System.Drawing.Size, System.Drawing">
+    <value>452, 36</value>
+  </data>
+  <data name="BasicLabel11.TabIndex" type="System.Int32, mscorlib">
+    <value>103</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel11.Name" xml:space="preserve">
+    <value>BasicLabel11</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel11.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel11.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel11.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="BasicLabel12.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="BasicLabel12.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1140, 450</value>
+  </data>
+  <data name="BasicLabel12.Size" type="System.Drawing.Size, System.Drawing">
+    <value>87, 36</value>
+  </data>
+  <data name="BasicLabel12.TabIndex" type="System.Int32, mscorlib">
+    <value>104</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel12.Name" xml:space="preserve">
+    <value>BasicLabel12</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel12.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel12.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel12.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="BasicLabel13.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="BasicLabel13.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1066, 269</value>
+  </data>
+  <data name="BasicLabel13.Size" type="System.Drawing.Size, System.Drawing">
+    <value>36, 137</value>
+  </data>
+  <data name="BasicLabel13.TabIndex" type="System.Int32, mscorlib">
+    <value>105</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel13.Name" xml:space="preserve">
+    <value>BasicLabel13</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel13.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel13.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel13.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="BasicLabel14.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="BasicLabel14.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1277, 539</value>
+  </data>
+  <data name="BasicLabel14.Size" type="System.Drawing.Size, System.Drawing">
+    <value>30, 44</value>
+  </data>
+  <data name="BasicLabel14.TabIndex" type="System.Int32, mscorlib">
+    <value>106</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel14.Name" xml:space="preserve">
+    <value>BasicLabel14</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel14.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel14.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel14.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="BasicLabel15.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="BasicLabel15.Location" type="System.Drawing.Point, System.Drawing">
+    <value>534, 655</value>
+  </data>
+  <data name="BasicLabel15.Size" type="System.Drawing.Size, System.Drawing">
+    <value>126, 36</value>
+  </data>
+  <data name="BasicLabel15.TabIndex" type="System.Int32, mscorlib">
+    <value>108</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel15.Name" xml:space="preserve">
+    <value>BasicLabel15</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel15.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel15.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel15.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="Pipe6.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>On</value>
+  </data>
+  <data name="Pipe6.Location" type="System.Drawing.Point, System.Drawing">
+    <value>535, 655</value>
+  </data>
+  <data name="Pipe6.Size" type="System.Drawing.Size, System.Drawing">
+    <value>126, 36</value>
+  </data>
+  <data name="Pipe6.TabIndex" type="System.Int32, mscorlib">
+    <value>107</value>
+  </data>
+  <data name="&gt;&gt;Pipe6.Name" xml:space="preserve">
+    <value>Pipe6</value>
+  </data>
+  <data name="&gt;&gt;Pipe6.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.Pipe, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;Pipe6.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Pipe6.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="Pipe7.Location" type="System.Drawing.Point, System.Drawing">
+    <value>479, 439</value>
+  </data>
+  <data name="Pipe7.Size" type="System.Drawing.Size, System.Drawing">
+    <value>101, 103</value>
+  </data>
+  <data name="Pipe7.TabIndex" type="System.Int32, mscorlib">
+    <value>109</value>
+  </data>
+  <data name="&gt;&gt;Pipe7.Name" xml:space="preserve">
+    <value>Pipe7</value>
+  </data>
+  <data name="&gt;&gt;Pipe7.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.Pipe, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;Pipe7.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Pipe7.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="BasicLabel17.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="BasicLabel17.Location" type="System.Drawing.Point, System.Drawing">
+    <value>490, 542</value>
+  </data>
+  <data name="BasicLabel17.Size" type="System.Drawing.Size, System.Drawing">
+    <value>37, 52</value>
+  </data>
+  <data name="BasicLabel17.TabIndex" type="System.Int32, mscorlib">
+    <value>112</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel17.Name" xml:space="preserve">
+    <value>BasicLabel17</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel17.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel17.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel17.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="Pipe8.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>On</value>
+  </data>
+  <data name="Pipe8.Location" type="System.Drawing.Point, System.Drawing">
+    <value>490, 542</value>
+  </data>
+  <data name="Pipe8.Size" type="System.Drawing.Size, System.Drawing">
+    <value>37, 52</value>
+  </data>
+  <data name="Pipe8.TabIndex" type="System.Int32, mscorlib">
+    <value>111</value>
+  </data>
+  <data name="&gt;&gt;Pipe8.Name" xml:space="preserve">
+    <value>Pipe8</value>
+  </data>
+  <data name="&gt;&gt;Pipe8.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.Pipe, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;Pipe8.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Pipe8.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="BasicLabel16.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="BasicLabel16.Location" type="System.Drawing.Point, System.Drawing">
+    <value>650, 747</value>
+  </data>
+  <data name="BasicLabel16.Size" type="System.Drawing.Size, System.Drawing">
+    <value>519, 71</value>
+  </data>
+  <data name="BasicLabel16.TabIndex" type="System.Int32, mscorlib">
+    <value>113</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel16.Name" xml:space="preserve">
+    <value>BasicLabel16</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel16.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel16.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel16.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="Pipe9.Location" type="System.Drawing.Point, System.Drawing">
+    <value>660, 642</value>
+  </data>
+  <data name="Pipe9.Size" type="System.Drawing.Size, System.Drawing">
+    <value>102, 105</value>
+  </data>
+  <data name="Pipe9.TabIndex" type="System.Int32, mscorlib">
+    <value>114</value>
+  </data>
+  <data name="&gt;&gt;Pipe9.Name" xml:space="preserve">
+    <value>Pipe9</value>
+  </data>
+  <data name="&gt;&gt;Pipe9.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.Pipe, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;Pipe9.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Pipe9.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="BasicLabel18.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="BasicLabel18.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Arial, 15pt, style=Bold</value>
+  </data>
+  <data name="BasicLabel18.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="BasicLabel18.Location" type="System.Drawing.Point, System.Drawing">
+    <value>820, 769</value>
+  </data>
+  <data name="BasicLabel18.Size" type="System.Drawing.Size, System.Drawing">
+    <value>214, 30</value>
+  </data>
+  <data name="BasicLabel18.TabIndex" type="System.Int32, mscorlib">
+    <value>115</value>
+  </data>
+  <data name="BasicLabel18.Text" xml:space="preserve">
+    <value>WATER SOURCE</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel18.Name" xml:space="preserve">
+    <value>BasicLabel18</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel18.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel18.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel18.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="PilotLight5.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Arial, 10pt</value>
+  </data>
+  <data name="PilotLight5.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>On</value>
+  </data>
+  <data name="PilotLight5.Location" type="System.Drawing.Point, System.Drawing">
+    <value>453, 80</value>
+  </data>
+  <data name="PilotLight5.Size" type="System.Drawing.Size, System.Drawing">
+    <value>102, 149</value>
+  </data>
+  <data name="PilotLight5.TabIndex" type="System.Int32, mscorlib">
+    <value>116</value>
+  </data>
+  <data name="PilotLight5.Text" xml:space="preserve">
+    <value>ALARM SILENCE </value>
+  </data>
+  <data name="&gt;&gt;PilotLight5.Name" xml:space="preserve">
+    <value>PilotLight5</value>
+  </data>
+  <data name="&gt;&gt;PilotLight5.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.PilotLight, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;PilotLight5.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;PilotLight5.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="PilotLight6.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Arial, 10pt</value>
+  </data>
+  <data name="PilotLight6.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>On</value>
+  </data>
+  <data name="PilotLight6.Location" type="System.Drawing.Point, System.Drawing">
+    <value>262, 80</value>
+  </data>
+  <data name="PilotLight6.Size" type="System.Drawing.Size, System.Drawing">
+    <value>102, 149</value>
+  </data>
+  <data name="PilotLight6.TabIndex" type="System.Int32, mscorlib">
+    <value>117</value>
+  </data>
+  <data name="PilotLight6.Text" xml:space="preserve">
+    <value>ALARM RESET</value>
+  </data>
+  <data name="&gt;&gt;PilotLight6.Name" xml:space="preserve">
+    <value>PilotLight6</value>
+  </data>
+  <data name="&gt;&gt;PilotLight6.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.PilotLight, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;PilotLight6.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;PilotLight6.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="SoundPlayer1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>158, 17</value>
+  </metadata>
+  <data name="SoundPlayer1.PLCAddressValue" type="MfgControl.AdvancedHMI.Drivers.PLCAddressItem, MfgControl.AdvancedHMI.Drivers">
+    <value>B3:3/8</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>8, 16</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>1656, 814</value>
+  </data>
+  <data name="&gt;&gt;PilotLight6.Name" xml:space="preserve">
+    <value>PilotLight6</value>
+  </data>
+  <data name="&gt;&gt;PilotLight6.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.PilotLight, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;PilotLight6.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;PilotLight6.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;PilotLight5.Name" xml:space="preserve">
+    <value>PilotLight5</value>
+  </data>
+  <data name="&gt;&gt;PilotLight5.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.PilotLight, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;PilotLight5.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;PilotLight5.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel18.Name" xml:space="preserve">
+    <value>BasicLabel18</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel18.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel18.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel18.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;Pipe9.Name" xml:space="preserve">
+    <value>Pipe9</value>
+  </data>
+  <data name="&gt;&gt;Pipe9.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.Pipe, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;Pipe9.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Pipe9.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel16.Name" xml:space="preserve">
+    <value>BasicLabel16</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel16.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel16.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel16.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel17.Name" xml:space="preserve">
+    <value>BasicLabel17</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel17.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel17.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel17.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;Pipe8.Name" xml:space="preserve">
+    <value>Pipe8</value>
+  </data>
+  <data name="&gt;&gt;Pipe8.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.Pipe, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;Pipe8.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Pipe8.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;Pipe7.Name" xml:space="preserve">
+    <value>Pipe7</value>
+  </data>
+  <data name="&gt;&gt;Pipe7.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.Pipe, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;Pipe7.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Pipe7.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel15.Name" xml:space="preserve">
+    <value>BasicLabel15</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel15.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel15.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel15.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;Pipe6.Name" xml:space="preserve">
+    <value>Pipe6</value>
+  </data>
+  <data name="&gt;&gt;Pipe6.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.Pipe, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;Pipe6.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Pipe6.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel14.Name" xml:space="preserve">
+    <value>BasicLabel14</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel14.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel14.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel14.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel13.Name" xml:space="preserve">
+    <value>BasicLabel13</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel13.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel13.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel13.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel12.Name" xml:space="preserve">
+    <value>BasicLabel12</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel12.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel12.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel12.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel11.Name" xml:space="preserve">
+    <value>BasicLabel11</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel11.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel11.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel11.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel10.Name" xml:space="preserve">
+    <value>BasicLabel10</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel10.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel10.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel10.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel9.Name" xml:space="preserve">
+    <value>BasicLabel9</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel9.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel9.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel9.ZOrder" xml:space="preserve">
+    <value>15</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel8.Name" xml:space="preserve">
+    <value>BasicLabel8</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel8.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel8.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel8.ZOrder" xml:space="preserve">
+    <value>16</value>
+  </data>
+  <data name="&gt;&gt;BasicIndicator3.Name" xml:space="preserve">
+    <value>BasicIndicator3</value>
+  </data>
+  <data name="&gt;&gt;BasicIndicator3.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicIndicator, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicIndicator3.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicIndicator3.ZOrder" xml:space="preserve">
+    <value>17</value>
+  </data>
+  <data name="&gt;&gt;BasicIndicator2.Name" xml:space="preserve">
+    <value>BasicIndicator2</value>
+  </data>
+  <data name="&gt;&gt;BasicIndicator2.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicIndicator, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicIndicator2.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicIndicator2.ZOrder" xml:space="preserve">
+    <value>18</value>
+  </data>
+  <data name="&gt;&gt;BasicIndicator1.Name" xml:space="preserve">
+    <value>BasicIndicator1</value>
+  </data>
+  <data name="&gt;&gt;BasicIndicator1.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicIndicator, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicIndicator1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicIndicator1.ZOrder" xml:space="preserve">
+    <value>19</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel6.Name" xml:space="preserve">
+    <value>BasicLabel6</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel6.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel6.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel6.ZOrder" xml:space="preserve">
+    <value>20</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel5.Name" xml:space="preserve">
+    <value>BasicLabel5</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel5.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel5.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel5.ZOrder" xml:space="preserve">
+    <value>21</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel4.Name" xml:space="preserve">
+    <value>BasicLabel4</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel4.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel4.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel4.ZOrder" xml:space="preserve">
+    <value>22</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel7.Name" xml:space="preserve">
+    <value>BasicLabel7</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel7.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel7.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel7.ZOrder" xml:space="preserve">
+    <value>23</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel3.Name" xml:space="preserve">
+    <value>BasicLabel3</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel3.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel3.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel3.ZOrder" xml:space="preserve">
+    <value>24</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel2.Name" xml:space="preserve">
+    <value>BasicLabel2</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel2.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel2.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel2.ZOrder" xml:space="preserve">
+    <value>25</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel1.Name" xml:space="preserve">
+    <value>BasicLabel1</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel1.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BasicLabel, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BasicLabel1.ZOrder" xml:space="preserve">
+    <value>26</value>
+  </data>
+  <data name="&gt;&gt;Pipe5.Name" xml:space="preserve">
+    <value>Pipe5</value>
+  </data>
+  <data name="&gt;&gt;Pipe5.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.Pipe, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;Pipe5.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Pipe5.ZOrder" xml:space="preserve">
+    <value>27</value>
+  </data>
+  <data name="&gt;&gt;Pipe2.Name" xml:space="preserve">
+    <value>Pipe2</value>
+  </data>
+  <data name="&gt;&gt;Pipe2.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.Pipe, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;Pipe2.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Pipe2.ZOrder" xml:space="preserve">
+    <value>28</value>
+  </data>
+  <data name="&gt;&gt;Pipe4.Name" xml:space="preserve">
+    <value>Pipe4</value>
+  </data>
+  <data name="&gt;&gt;Pipe4.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.Pipe, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;Pipe4.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Pipe4.ZOrder" xml:space="preserve">
+    <value>29</value>
+  </data>
+  <data name="&gt;&gt;Pipe3.Name" xml:space="preserve">
+    <value>Pipe3</value>
+  </data>
+  <data name="&gt;&gt;Pipe3.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.Pipe, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;Pipe3.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Pipe3.ZOrder" xml:space="preserve">
+    <value>30</value>
+  </data>
+  <data name="&gt;&gt;BarMeter1.Name" xml:space="preserve">
+    <value>BarMeter1</value>
+  </data>
+  <data name="&gt;&gt;BarMeter1.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.BarMeter, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;BarMeter1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BarMeter1.ZOrder" xml:space="preserve">
+    <value>31</value>
+  </data>
+  <data name="&gt;&gt;Pipe1.Name" xml:space="preserve">
+    <value>Pipe1</value>
+  </data>
+  <data name="&gt;&gt;Pipe1.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.Pipe, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;Pipe1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Pipe1.ZOrder" xml:space="preserve">
+    <value>32</value>
+  </data>
+  <data name="&gt;&gt;Tank1.Name" xml:space="preserve">
+    <value>Tank1</value>
+  </data>
+  <data name="&gt;&gt;Tank1.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.Tank, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;Tank1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Tank1.ZOrder" xml:space="preserve">
+    <value>33</value>
+  </data>
+  <data name="&gt;&gt;PilotLight4.Name" xml:space="preserve">
+    <value>PilotLight4</value>
+  </data>
+  <data name="&gt;&gt;PilotLight4.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.PilotLight, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;PilotLight4.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;PilotLight4.ZOrder" xml:space="preserve">
+    <value>34</value>
+  </data>
+  <data name="&gt;&gt;PilotLight3.Name" xml:space="preserve">
+    <value>PilotLight3</value>
+  </data>
+  <data name="&gt;&gt;PilotLight3.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.PilotLight, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;PilotLight3.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;PilotLight3.ZOrder" xml:space="preserve">
+    <value>35</value>
+  </data>
+  <data name="&gt;&gt;PilotLight2.Name" xml:space="preserve">
+    <value>PilotLight2</value>
+  </data>
+  <data name="&gt;&gt;PilotLight2.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.PilotLight, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;PilotLight2.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;PilotLight2.ZOrder" xml:space="preserve">
+    <value>36</value>
+  </data>
+  <data name="&gt;&gt;PilotLight1.Name" xml:space="preserve">
+    <value>PilotLight1</value>
+  </data>
+  <data name="&gt;&gt;PilotLight1.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.PilotLight, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;PilotLight1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;PilotLight1.ZOrder" xml:space="preserve">
+    <value>37</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>WATER_TANK</value>
+  </data>
+  <data name="&gt;&gt;OpcDaCom1.Name" xml:space="preserve">
+    <value>OpcDaCom1</value>
+  </data>
+  <data name="&gt;&gt;OpcDaCom1.Type" xml:space="preserve">
+    <value>AdvancedHMIDrivers.OpcDaCom, AdvancedHMIDrivers, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;SoundPlayer1.Name" xml:space="preserve">
+    <value>SoundPlayer1</value>
+  </data>
+  <data name="&gt;&gt;SoundPlayer1.Type" xml:space="preserve">
+    <value>AdvancedHMIControls.SoundPlayer, AdvancedHMIControls, Version=3.9.9.24, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>WATER_TANK</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+</root>
